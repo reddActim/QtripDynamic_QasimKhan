@@ -26,8 +26,7 @@ async function fetchCities() {
     return null;
   }
   
-  let result = await response.json();
-  return result;
+  return await response.json();
 
   }
   catch(error)
