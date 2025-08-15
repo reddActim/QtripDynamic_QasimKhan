@@ -22,7 +22,7 @@ async function fetchCities() {
   let response = await fetch(config.backendEndpoint+"/cities");
   if(!response.ok)
   {
-    console.error("http error:", response.status);
+    console.log("http error:", response.status);
     return null;
   }
   
@@ -31,7 +31,7 @@ async function fetchCities() {
   }
   catch(error)
   {
-    console.error("Network error:", error); 
+    console.log("Network error:", error); 
     return null;
   }
 }

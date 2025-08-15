@@ -19,14 +19,14 @@ async function fetchAdventures(city) {
   let response = await fetch(`${config.backendEndpoint}/adventures?city=${city}`);
   if(!response.ok)
   {
-    console.error("http error:", response.status);
+    console.log("http error:", response.status);
     return null;
   }
   return await response.json();
   }
   catch(error)
   {
-    console.error("Network error:", error); 
+    console.log("Network error:", error); 
     return null;
   }
 

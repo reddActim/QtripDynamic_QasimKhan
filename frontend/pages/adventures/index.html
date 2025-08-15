@@ -161,6 +161,7 @@
             // 1. Change the DOM to clear the Duration filter. Refer clearCategory() below
             document.getElementById("data").textContent = "";
             filters["duration"]="";
+            document.getElementById("duration-select").selectedIndex = 0;
             let filteredList = filterFunction(adventures, filters);
             addAdventureToDOM(filteredList);
             // 2. Invoke saveFiltersToLocalStorage here
